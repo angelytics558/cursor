@@ -1,23 +1,23 @@
-# DeepMind-style model card template
+# GitHub Pages model card template
 
-This repository contains a lightweight, static model-card template inspired by the public Google DeepMind Gemini Omni Flash model card.
+This repository contains a GitHub Pages Markdown model-card template inspired by the public Google DeepMind Gemini Omni Flash model card.
 
 ## Files
 
-- `index.html` - semantic HTML template populated with Gemini Omni Flash example content.
-- `styles.css` - responsive styling for the hero, section navigation, content cards, and footer.
+- `index.md` - GitHub Pages Markdown template populated with Gemini Omni Flash example content.
+- `_config.yml` - minimal GitHub Pages configuration using a supported Jekyll theme.
 
 ## Usage
 
-Open `index.html` in a browser, or serve the folder with any static server:
+Enable GitHub Pages for this repository and point Pages at the branch that contains `index.md`. GitHub Pages will render the Markdown file as the site homepage using the theme configured in `_config.yml`.
+
+You can also preview it locally with any Markdown viewer or with Jekyll if your environment has it installed:
 
 ```bash
-python3 -m http.server 8000
+bundle exec jekyll serve
 ```
 
-Then visit `http://localhost:8000`.
-
-To reuse the template for another model, replace the example copy in `index.html` while keeping the section structure:
+To reuse the template for another model, replace the example copy in `index.md` while keeping the section structure:
 
 1. Model Information
 2. Model Data
