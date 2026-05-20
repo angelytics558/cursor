@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gemini Omni Flash - Model Card Template</title>
+    <meta
+      name="description"
+      content="A reusable model card template based on the structure of the Google DeepMind Gemini Omni Flash page."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Model cards home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Model Cards</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#model-information">Model Information</a>
+        <a href="#evaluation">Evaluation</a>
+        <a href="#safety">Safety</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Published 19 May 2026</p>
+          <h1>Gemini Omni Flash</h1>
+          <p class="lede">
+            A reusable model-card page template for summarizing model capabilities,
+            limitations, distribution, evaluation, and responsible AI considerations.
+          </p>
+        </div>
+
+        <aside class="hero-panel" aria-label="Model summary">
+          <p class="panel-label">Published</p>
+          <p class="panel-value">May 2026</p>
+          <p class="panel-label">Model type</p>
+          <p class="panel-value">Multimodal generative model</p>
+        </aside>
+      </section>
+
+      <section class="intro section-shell">
+        <p>
+          Model Cards are intended to provide developers with essential,
+          summarized information on models, including overviews of known
+          limitations and mitigation approaches. Model cards may be updated from
+          time to time; for example, to include updated evaluations as the model
+          is improved or revised.
+        </p>
+      </section>
+
+      <section class="contents section-shell" aria-labelledby="contents-title">
+        <h2 id="contents-title">Contents</h2>
+        <ol class="contents-grid">
+          <li><a href="#model-information">Model Information</a></li>
+          <li><a href="#model-data">Model Data</a></li>
+          <li><a href="#implementation">Implementation and Sustainability</a></li>
+          <li><a href="#distribution">Distribution</a></li>
+          <li><a href="#evaluation">Evaluation</a></li>
+          <li><a href="#usage">Intended Usage and Limitations</a></li>
+          <li><a href="#safety">Ethics and Content Safety</a></li>
+        </ol>
+      </section>
+
+      <section class="snapshot section-shell" aria-label="Model snapshot">
+        <article class="metric-card">
+          <span class="metric-label">Inputs</span>
+          <p>Text strings, images, audio, and video files.</p>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">Outputs</span>
+          <p>High-quality, high-resolution video with audio.</p>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">Architecture</span>
+          <p>Transformer-based model with native multimodal support.</p>
+        </article>
+      </section>
+
+      <div class="content-layout">
+        <aside class="section-nav" aria-label="Section navigation">
+          <a href="#model-information">Model Information</a>
+          <a href="#model-data">Model Data</a>
+          <a href="#implementation">Implementation</a>
+          <a href="#distribution">Distribution</a>
+          <a href="#evaluation">Evaluation</a>
+          <a href="#usage">Usage</a>
+          <a href="#safety">Safety</a>
+        </aside>
+
+        <div class="sections">
+          <section id="model-information" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">01</p>
+              <h2>Model Information</h2>
+            </div>
+
+            <article>
+              <h3>Description</h3>
+              <p>
+                Gemini Omni Flash is our next step towards models that can
+                create and edit anything from any input, starting with video. It
+                combines Gemini's intelligence with generative media models,
+                representing a leap forward in world understanding,
+                multimodality, and editing.
+              </p>
+            </article>
+
+            <div class="two-column">
+              <article>
+                <h3>Inputs</h3>
+                <p>Text strings, images, audio, and video files.</p>
+              </article>
+              <article>
+                <h3>Outputs</h3>
+                <p>High-quality, high-resolution video with audio.</p>
+              </article>
+            </div>
+
+            <article>
+              <h3>Architecture</h3>
+              <p>
+                Gemini Omni Flash is a transformer-based model with native
+                multimodal support for text, vision, video, and audio inputs.
+              </p>
+            </article>
+          </section>
+
+          <section id="model-data" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">02</p>
+              <h2>Model Data</h2>
+            </div>
+
+            <article>
+              <h3>Training Dataset</h3>
+              <p>
+                Gemini Omni Flash was trained on audio, video, image, and text
+                data. Audio and video datasets were annotated with text captions
+                at different levels of detail.
+              </p>
+            </article>
+
+            <article>
+              <h3>Training Data Processing</h3>
+              <p>
+                Training videos were filtered for compliance, safety, and
+                quality metrics, then deduplicated semantically.
+              </p>
+            </article>
+          </section>
+
+          <section id="implementation" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">03</p>
+              <h2>Implementation and Sustainability</h2>
+            </div>
+
+            <article>
+              <h3>Hardware</h3>
+              <p>
+                Gemini Omni Flash was trained using Google's Tensor Processing
+                Units (TPUs), which are designed to handle the massive
+                computations involved in training large models. The efficiencies
+                gained through TPUs are aligned with Google's commitment to
+                operate sustainably.
+              </p>
+            </article>
+
+            <article>
+              <h3>Software</h3>
+              <p>Training was done using JAX and ML Pathways.</p>
+            </article>
+          </section>
+
+          <section id="distribution" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">04</p>
+              <h2>Distribution</h2>
+            </div>
+
+            <article class="callout">
+              <h3>Channels</h3>
+              <p>
+                Gemini Omni Flash is distributed through documented channels.
+                Replace this block with API, product, licensing, or deployment
+                details for your model.
+              </p>
+            </article>
+          </section>
+
+          <section id="evaluation" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">05</p>
+              <h2>Evaluation</h2>
+            </div>
+
+            <article>
+              <h3>Approach</h3>
+              <p>
+                Evaluations for T2VA, I2VA, R2VA, video editing, and image
+                generation are expected to be shared when the model rolls out to
+                developers and enterprise customers via APIs.
+              </p>
+            </article>
+          </section>
+
+          <section id="usage" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">06</p>
+              <h2>Intended Usage and Limitations</h2>
+            </div>
+
+            <article>
+              <h3>Benefit and Intended Usage</h3>
+              <p>
+                Gemini Omni Flash can be used to generate high-quality,
+                high-resolution videos from any input in a wide range of visual
+                styles. It can follow simple and complex instructions, simulate
+                real-world physics, and edit videos through conversation.
+              </p>
+            </article>
+
+            <article>
+              <h3>Known Limitations</h3>
+              <p>
+                Maintaining complete consistency throughout edits, generating
+                scenes with complex motion, and rendering perfectly accurate text
+                remain challenging.
+              </p>
+            </article>
+
+            <article>
+              <h3>Acceptable Usage</h3>
+              <p>
+                Google's Generative AI Prohibited Use Policy applies to uses of
+                the model in accordance with the applicable terms of service.
+                Replace this section with the policies and restrictions that
+                govern your model.
+              </p>
+            </article>
+          </section>
+
+          <section id="safety" class="model-section">
+            <div class="section-heading">
+              <p class="eyebrow">07</p>
+              <h2>Ethics and Content Safety</h2>
+            </div>
+
+            <article>
+              <h3>Evaluation Approach</h3>
+              <p>
+                Gemini Omni Flash was developed in partnership with internal
+                safety, security, and responsibility teams. Evaluations included
+                training and development reviews, human red teaming, automated
+                red teaming, and ethics and safety reviews.
+              </p>
+            </article>
+
+            <article>
+              <h3>Responsible Innovation</h3>
+              <p>
+                Multimodal generation and editing tools can lower barriers to
+                entry, transform education through personalized audio-visual
+                content, and accelerate research in robotics, computer vision,
+                and generative 3D technologies.
+              </p>
+              <ul>
+                <li>
+                  Pre-training mitigations used diverse synthetic captioning to
+                  improve representation across concepts.
+                </li>
+                <li>
+                  Post-training mitigations included production filters and
+                  SynthID watermarking for AI-generated content.
+                </li>
+              </ul>
+            </article>
+          </section>
+        </div>
+      </div>
+
+      <section class="latest section-shell" aria-labelledby="latest-title">
+        <div class="section-heading">
+          <p class="eyebrow">Explore</p>
+          <h2 id="latest-title">Latest model cards</h2>
+        </div>
+
+        <div class="latest-grid">
+          <a href="#">Lyria 3</a>
+          <a href="#">Gemini 3.1 Pro</a>
+          <a href="#">Gemini 3.1 Flash Image</a>
+          <a href="#">Gemini 3.1 Flash-Lite</a>
+          <a href="#">Gemini 3.1 Flash Live</a>
+          <a href="#">Veo 3.1 Lite</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Template adapted from the public information architecture of a model
+        card page. Replace example text before publishing your own card.
+      </p>
+    </footer>
+  </body>
+</html>
